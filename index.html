@@ -1,0 +1,811 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Nexaora | Business Solutions</title>
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet"
+          href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+          rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+
+<nav class="navbar navbar-expand-lg navbar-light fixed-top">
+    <div class="container">
+
+        <!-- Website Logo -->
+        <a class="navbar-brand" href="#home">
+            <i class="bi bi-layers-half"></i>
+            NEXA<span>ORA.</span>
+        </a>
+
+        <!-- Mobile Hamburger Button -->
+        <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarMenu"
+                aria-controls="navbarMenu"
+                aria-expanded="false"
+                aria-label="Toggle navigation">
+
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Navigation Links -->
+        <div class="collapse navbar-collapse" id="navbarMenu">
+
+            <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+
+                <li class="nav-item">
+                    <a class="nav-link active" href="#home">Home</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#about">About Us</a>
+                </li>
+
+                <!-- Dropdown -->
+                <li class="nav-item dropdown">
+
+                    <a class="nav-link dropdown-toggle"
+                       href="#services"
+                       role="button"
+                       data-bs-toggle="dropdown"
+                       aria-expanded="false">
+                        Our Services
+                    </a>
+
+                    <ul class="dropdown-menu">
+
+                        <li>
+                            <a class="dropdown-item" href="#service1">
+                                Service 1
+                            </a>
+                        </li>
+
+                        <li>
+                            <a class="dropdown-item" href="#service2">
+                                Service 2
+                            </a>
+                        </li>
+
+                        <li>
+                            <a class="dropdown-item" href="#service3">
+                                Service 3
+                            </a>
+                        </li>
+
+                    </ul>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#projects">Our Projects</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#contact">Contact Us</a>
+                </li>
+
+            </ul>
+
+            <!-- Get Started Button -->
+            <a href="#contact" class="btn btn-primary nav-btn">
+                Get Started <i class="bi bi-arrow-right"></i>
+            </a>
+
+        </div>
+    </div>
+</nav>
+
+
+<!-- ================= HERO SECTION ================= -->
+
+<section id="home" class="hero-section">
+
+    <div id="heroCarousel"
+         class="carousel slide carousel-fade"
+         data-bs-ride="carousel"
+         data-bs-interval="4500">
+
+        <!-- Carousel Indicators -->
+        <div class="carousel-indicators">
+
+            <button type="button"
+                    data-bs-target="#heroCarousel"
+                    data-bs-slide-to="0"
+                    class="active"
+                    aria-current="true"
+                    aria-label="Slide 1">
+            </button>
+
+            <button type="button"
+                    data-bs-target="#heroCarousel"
+                    data-bs-slide-to="1"
+                    aria-label="Slide 2">
+            </button>
+
+            <button type="button"
+                    data-bs-target="#heroCarousel"
+                    data-bs-slide-to="2"
+                    aria-label="Slide 3">
+            </button>
+
+        </div>
+
+        <div class="carousel-inner">
+
+            <!-- Slide 1 -->
+            <div class="carousel-item active">
+
+                <div class="hero-slide slide-one">
+
+                    <div class="hero-overlay"></div>
+
+                    <div class="container hero-content">
+
+                        <span class="hero-subtitle">
+                            WELCOME TO NEXAORA
+                        </span>
+
+                        <h1>
+                            Transform Your Ideas
+                            Into <span>Reality</span>
+                        </h1>
+
+                        <p>
+                            We help businesses grow with innovative
+                            strategies, modern technology and creative
+                            digital solutions.
+                        </p>
+
+                        <a href="#about" class="btn hero-btn">
+                            Read More <i class="bi bi-arrow-right"></i>
+                        </a>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="carousel-item">
+
+                <div class="hero-slide slide-two">
+
+                    <div class="hero-overlay"></div>
+
+                    <div class="container hero-content">
+
+                        <span class="hero-subtitle">
+                            INNOVATION MEETS EXCELLENCE
+                        </span>
+
+                        <h1>
+                            Build Your Future
+                            With <span>Innovation</span>
+                        </h1>
+
+                        <p>
+                            Discover powerful business solutions that
+                            improve performance, inspire creativity and
+                            accelerate your success.
+                        </p>
+
+                        <a href="#services" class="btn hero-btn">
+                            Read More <i class="bi bi-arrow-right"></i>
+                        </a>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="carousel-item">
+
+                <div class="hero-slide slide-three">
+
+                    <div class="hero-overlay"></div>
+
+                    <div class="container hero-content">
+
+                        <span class="hero-subtitle">
+                            YOUR SUCCESS IS OUR PRIORITY
+                        </span>
+
+                        <h1>
+                            Let's Grow
+                            Your <span>Business</span>
+                        </h1>
+
+                        <p>
+                            Partner with our expert team and take your
+                            business to the next level through smart
+                            strategies and meaningful results.
+                        </p>
+
+                        <a href="#contact" class="btn hero-btn">
+                            Read More <i class="bi bi-arrow-right"></i>
+                        </a>
+
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Previous Arrow -->
+        <button class="carousel-control-prev"
+                type="button"
+                data-bs-target="#heroCarousel"
+                data-bs-slide="prev">
+
+            <span class="carousel-control-prev-icon"></span>
+            <span class="visually-hidden">Previous</span>
+
+        </button>
+
+        <!-- Next Arrow -->
+        <button class="carousel-control-next"
+                type="button"
+                data-bs-target="#heroCarousel"
+                data-bs-slide="next">
+
+            <span class="carousel-control-next-icon"></span>
+            <span class="visually-hidden">Next</span>
+
+        </button>
+
+    </div>
+</section>
+
+
+<!-- ================= ABOUT US ================= -->
+
+<section id="about" class="about-section section-padding">
+
+    <div class="container">
+
+        <div class="row align-items-center g-5">
+
+            <!-- Left Column -->
+            <div class="col-lg-6">
+
+                <span class="section-tag">WHO WE ARE</span>
+
+                <h2 class="section-title">
+                    About <span>Us</span>
+                </h2>
+
+                <p class="about-intro">
+                    We believe in creating meaningful solutions that
+                    empower businesses to achieve extraordinary growth.
+                </p>
+
+                <!-- Bootstrap Tabs -->
+                <ul class="nav nav-pills about-tabs"
+                    id="aboutTabs"
+                    role="tablist">
+
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link active"
+                                id="company-tab"
+                                data-bs-toggle="pill"
+                                data-bs-target="#company"
+                                type="button"
+                                role="tab">
+                            Our Company
+                        </button>
+                    </li>
+
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link"
+                                id="mission-tab"
+                                data-bs-toggle="pill"
+                                data-bs-target="#mission"
+                                type="button"
+                                role="tab">
+                            Our Mission
+                        </button>
+                    </li>
+
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link"
+                                id="vision-tab"
+                                data-bs-toggle="pill"
+                                data-bs-target="#vision"
+                                type="button"
+                                role="tab">
+                            Our Vision
+                        </button>
+                    </li>
+
+                </ul>
+
+                <!-- Tab Content -->
+                <div class="tab-content about-tab-content">
+
+                    <!-- Company -->
+                    <div class="tab-pane fade show active"
+                         id="company"
+                         role="tabpanel"
+                         tabindex="0">
+
+                        <h4>We Create Opportunities</h4>
+
+                        <p>
+                            Nexaora is a modern business solutions
+                            company focused on delivering innovative
+                            services. Our experienced team combines
+                            creativity, technology and strategy to
+                            help brands build a strong digital presence.
+                        </p>
+
+                        <a href="#contact" class="btn btn-primary">
+                            Learn More
+                            <i class="bi bi-arrow-right"></i>
+                        </a>
+
+                    </div>
+
+                    <!-- Mission -->
+                    <div class="tab-pane fade"
+                         id="mission"
+                         role="tabpanel"
+                         tabindex="0">
+
+                        <h4>Driven By Purpose</h4>
+
+                        <p>
+                            Our mission is to empower businesses with
+                            reliable, innovative and result-oriented
+                            solutions. We focus on customer satisfaction,
+                            quality and long-term partnerships.
+                        </p>
+
+                        <a href="#contact" class="btn btn-primary">
+                            Learn More
+                            <i class="bi bi-arrow-right"></i>
+                        </a>
+
+                    </div>
+
+                    <!-- Vision -->
+                    <div class="tab-pane fade"
+                         id="vision"
+                         role="tabpanel"
+                         tabindex="0">
+
+                        <h4>Creating A Better Tomorrow</h4>
+
+                        <p>
+                            Our vision is to become a trusted partner
+                            for businesses worldwide by embracing
+                            innovation, building lasting relationships
+                            and creating opportunities for sustainable
+                            growth.
+                        </p>
+
+                        <a href="#contact" class="btn btn-primary">
+                            Learn More
+                            <i class="bi bi-arrow-right"></i>
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Right Column -->
+            <div class="col-lg-6">
+
+                <div class="about-image-wrapper">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=1000"
+                        alt="Modern business office"
+                        class="img-fluid about-image"
+                        loading="lazy">
+
+                    <div class="experience-card">
+                        <h3>10+</h3>
+                        <p>Years of Excellence</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- ================= SERVICES ================= -->
+
+<section id="services" class="services-section section-padding">
+
+    <div class="container">
+
+        <!-- Section Heading -->
+        <div class="section-heading text-center">
+
+            <span class="section-tag">WHAT WE OFFER</span>
+
+            <h2 class="section-title">
+                Our <span>Services</span>
+            </h2>
+
+            <p>
+                We provide comprehensive business solutions designed
+                to help organizations achieve their goals. From digital
+                innovation and creative design to strategic consulting,
+                our dedicated team delivers quality, reliability and
+                measurable results that support your long-term success.
+            </p>
+
+        </div>
+
+        <!-- Services Grid -->
+        <div class="row g-4 mt-3">
+
+            <!-- Service 1 -->
+            <div class="col-lg-4 col-md-6" id="service1">
+
+                <div class="service-card">
+
+                    <div class="service-icon">
+                        <i class="bi bi-laptop"></i>
+                    </div>
+
+                    <h4>Service 1</h4>
+
+                    <p>
+                        Modern web development solutions to build
+                        attractive, responsive and powerful websites
+                        for your business.
+                    </p>
+
+                    <a href="#contact" class="service-link">
+                        Read More <i class="bi bi-arrow-right"></i>
+                    </a>
+
+                </div>
+            </div>
+
+            <!-- Service 2 -->
+            <div class="col-lg-4 col-md-6" id="service2">
+
+                <div class="service-card">
+
+                    <div class="service-icon">
+                        <i class="bi bi-megaphone"></i>
+                    </div>
+
+                    <h4>Service 2</h4>
+
+                    <p>
+                        Effective digital marketing strategies that
+                        improve brand visibility and connect you
+                        with the right audience.
+                    </p>
+
+                    <a href="#contact" class="service-link">
+                        Read More <i class="bi bi-arrow-right"></i>
+                    </a>
+
+                </div>
+            </div>
+
+            <!-- Service 3 -->
+            <div class="col-lg-4 col-md-6" id="service3">
+
+                <div class="service-card">
+
+                    <div class="service-icon">
+                        <i class="bi bi-palette"></i>
+                    </div>
+
+                    <h4>Service 3</h4>
+
+                    <p>
+                        Creative graphic and UI/UX design services
+                        that make your brand stand out with
+                        beautiful experiences.
+                    </p>
+
+                    <a href="#contact" class="service-link">
+                        Read More <i class="bi bi-arrow-right"></i>
+                    </a>
+
+                </div>
+            </div>
+
+            <!-- Service 4 -->
+            <div class="col-lg-4 col-md-6">
+
+                <div class="service-card">
+
+                    <div class="service-icon">
+                        <i class="bi bi-graph-up-arrow"></i>
+                    </div>
+
+                    <h4>Service 4</h4>
+
+                    <p>
+                        Business growth consulting to improve
+                        productivity, identify opportunities and
+                        achieve better results.
+                    </p>
+
+                    <a href="#contact" class="service-link">
+                        Read More <i class="bi bi-arrow-right"></i>
+                    </a>
+
+                </div>
+            </div>
+
+            <!-- Service 5 -->
+            <div class="col-lg-4 col-md-6">
+
+                <div class="service-card">
+
+                    <div class="service-icon">
+                        <i class="bi bi-shield-check"></i>
+                    </div>
+
+                    <h4>Service 5</h4>
+
+                    <p>
+                        Reliable technology and security solutions
+                        that protect your business and digital
+                        infrastructure.
+                    </p>
+
+                    <a href="#contact" class="service-link">
+                        Read More <i class="bi bi-arrow-right"></i>
+                    </a>
+
+                </div>
+            </div>
+
+            <!-- Service 6 -->
+            <div class="col-lg-4 col-md-6">
+
+                <div class="service-card">
+
+                    <div class="service-icon">
+                        <i class="bi bi-headset"></i>
+                    </div>
+
+                    <h4>Service 6</h4>
+
+                    <p>
+                        Dedicated customer support and assistance
+                        to ensure smooth operations and customer
+                        satisfaction.
+                    </p>
+
+                    <a href="#contact" class="service-link">
+                        Read More <i class="bi bi-arrow-right"></i>
+                    </a>
+
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+
+<!-- ================= PROJECTS ================= -->
+
+<section id="projects" class="projects-section section-padding">
+
+    <div class="container">
+
+        <div class="section-heading text-center">
+
+            <span class="section-tag">OUR RECENT WORK</span>
+
+            <h2 class="section-title">
+                Our <span>Projects</span>
+            </h2>
+
+            <p>
+                Explore some of the creative solutions and projects
+                that demonstrate our commitment to innovation,
+                quality and excellence.
+            </p>
+
+        </div>
+
+        <div class="row g-4 mt-3">
+
+            <div class="col-md-4">
+
+                <div class="project-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800"
+                        alt="Digital business analytics"
+                        loading="lazy">
+
+                    <div class="project-info">
+                        <span>Digital Solutions</span>
+                        <h4>Business Growth Platform</h4>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-4">
+
+                <div class="project-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1558655146-9f40138edfeb?w=800"
+                        alt="Creative design project"
+                        loading="lazy">
+
+                    <div class="project-info">
+                        <span>Creative Design</span>
+                        <h4>Brand Identity Design</h4>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-4">
+
+                <div class="project-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=800"
+                        alt="Website development project"
+                        loading="lazy">
+
+                    <div class="project-info">
+                        <span>Web Development</span>
+                        <h4>Modern Website Design</h4>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+
+<!-- ================= CONTACT ================= -->
+
+<section id="contact" class="contact-section section-padding">
+
+    <div class="container">
+
+        <div class="contact-box text-center">
+
+            <span class="section-tag">LET'S WORK TOGETHER</span>
+
+            <h2>
+                Ready To Grow Your
+                <span>Business?</span>
+            </h2>
+
+            <p>
+                Have an idea or project in mind? Let's discuss
+                how Nexaora can help you achieve your goals.
+            </p>
+
+            <a href="mailto:hello@nexaora.example"
+               class="btn contact-btn">
+                Contact Us <i class="bi bi-arrow-right"></i>
+            </a>
+
+        </div>
+
+    </div>
+</section>
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer class="footer">
+
+    <div class="container">
+
+        <div class="row align-items-center gy-3">
+
+            <div class="col-md-6 text-center text-md-start">
+
+                <a href="#home" class="footer-logo">
+                    <i class="bi bi-layers-half"></i>
+                    NEXA<span>ORA.</span>
+                </a>
+
+                <p class="footer-text">
+                    Innovation today, success tomorrow.
+                </p>
+
+            </div>
+
+            <div class="col-md-6 text-center text-md-end">
+
+                <div class="social-links">
+
+                    <a href="https://www.facebook.com/"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       aria-label="Facebook">
+                        <i class="bi bi-facebook"></i>
+                    </a>
+
+                    <a href="https://www.instagram.com/"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       aria-label="Instagram">
+                        <i class="bi bi-instagram"></i>
+                    </a>
+
+                    <a href="https://www.linkedin.com/"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       aria-label="LinkedIn">
+                        <i class="bi bi-linkedin"></i>
+                    </a>
+
+                    <a href="https://www.twitter.com/"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       aria-label="Twitter">
+                        <i class="bi bi-twitter-x"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <hr>
+
+        <p class="copyright text-center">
+            &copy; <span id="currentYear"></span> Nexaora.
+            All Rights Reserved.
+        </p>
+
+    </div>
+</footer>
+
+
+<!-- Bootstrap 5 JavaScript Bundle -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- Custom JavaScript -->
+<script src="script.js"></script>
+
+</body>
+</html>
